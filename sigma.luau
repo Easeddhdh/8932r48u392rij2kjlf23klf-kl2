@@ -147,7 +147,7 @@ local LimbBackups = {
 	});
 	Torso = CreatePart({
 		Size = Vector3.new(2, 2, 1);
-		Color = Color3.new(0.6, 1, 0);
+		Color = Color3.new(4, 1.75, 2.36);
 		Transparency = 0.2;
 		Reflectance = -0.5;
 	});
